@@ -3,6 +3,7 @@
 !*/
 !*.java
 !.gitignore
+!README.md
 
 # Never track these, even if a .java file ends up inside them
 .idea/
