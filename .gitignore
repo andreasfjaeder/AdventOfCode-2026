@@ -1,0 +1,12 @@
+# Allow-list: ignore everything, then re-include only Java source files.
+*
+!*/
+!*.java
+!.gitignore
+
+# Never track these, even if a .java file ends up inside them
+.idea/
+out/
+
+# Puzzle inputs (already ignored by the rule above; listed for clarity)
+*.txt
