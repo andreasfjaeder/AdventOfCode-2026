@@ -1,12 +1,10 @@
 package D1;
 
-import java.io.IOException;
-import java.nio.file.Files;
-import java.nio.file.Path;
-import java.util.*;
-
 import static java.util.stream.Collectors.counting;
 import static java.util.stream.Collectors.groupingBy;
+
+import java.util.*;
+import utils.Utils;
 
 public class Day1 {
 
@@ -20,7 +18,7 @@ public class Day1 {
 
   private static long solve(Comparator<Map.Entry<Long, Long>> comparator) {
 
-    return getInput().stream()
+    return Utils.getInput("D1/input.txt").stream()
         .map(Long::parseLong)
         .collect(groupingBy(n -> n, counting()))
         .entrySet()
@@ -29,13 +27,5 @@ public class Day1 {
         .limit(3)
         .mapToLong(Map.Entry::getKey)
         .reduce(1, (a, b) -> a * b);
-  }
-
-  private static List<String> getInput() {
-    try {
-      return Files.readAllLines(Path.of("D1/input.txt"));
-    } catch (IOException e) {
-      throw new RuntimeException(e);
-    }
   }
 }

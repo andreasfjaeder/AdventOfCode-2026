@@ -1,6 +1,6 @@
-import D1.Day1;
+import D2.Day2;
 
 void main() {
-  IO.println(Day1.part1());
-  IO.println(Day1.part2());
+  IO.println(Day2.part1());
+  IO.println(Day2.part2());
 }
